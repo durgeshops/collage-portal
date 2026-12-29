@@ -1,0 +1,18 @@
+# Env & secrets
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/storage/
+backend/chroma_db/
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/out/

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-multipart
+pymupdf
+supabase
+google-genai
+PyJWT
+cryptography

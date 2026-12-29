@@ -6,7 +6,7 @@ app = FastAPI(title="College Notes & Notice AI Portal")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173", ],
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173", "https://collage-portal-vert.vercel.app",],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

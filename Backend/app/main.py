@@ -14,6 +14,7 @@ app.add_middleware(
 app.include_router(notices.router)
 app.include_router(notes.router)
 app.include_router(rag_chat.router)
+
 @app.get("/health")
 def health_check():
     return {"status": "ok"}
